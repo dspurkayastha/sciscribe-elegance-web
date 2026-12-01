@@ -8,7 +8,7 @@ export default function How() {
   return (
     <>
       <section className="s first"><div className="wrap">
-        <Head n="§5" title="How we work" lede="Plain steps, a fixed quote, and your files kept private." h1 big />
+        <Head n="§6" title="How we work" lede="Plain steps, a fixed quote, and your files kept private." h1 big />
         <ol className="steps">
           <li><b>Enquiry</b><span>You tell us what the work is, who it&apos;s for and when it&apos;s due.</span></li>
           <li><b>Scope and quote</b><span>We read what you send and reply with what we&apos;ll do, the timeline and a fixed price.</span></li>
@@ -18,7 +18,7 @@ export default function How() {
         </ol>
       </div></section>
       <section className="s"><div className="wrap">
-        <Head n="§5.1" title="Your files" />
+        <Head n="§6.1" title="Your files" />
         <div className="cols">
           <div><h3>Confidential</h3><p>Your drafts and data are used only for your project and not shared with anyone outside it.</p></div>
           <div><h3>Yours</h3><p>You keep full ownership and authorship of your work. We don&apos;t claim credit or co-authorship.</p></div>

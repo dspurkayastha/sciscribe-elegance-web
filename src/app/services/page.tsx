@@ -9,7 +9,7 @@ export default function Services() {
   return (
     <>
       <section className="s first"><div className="wrap">
-        <Head n="Services" title="What we do" lede="Each service works on research you wrote. You choose what we touch, and you approve every change." h1 big />
+        <Head n="§3" title="Services" lede="Each service works on research you wrote. You choose what we touch, and you approve every change." h1 big />
         <ServicesTable />
       </div></section>
 

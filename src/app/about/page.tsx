@@ -9,7 +9,7 @@ export default function About() {
   return (
     <>
       <section className="s first"><div className="wrap">
-        <Head n="About" title="About SciScribe" lede="A research editing and analysis company in Silchar, Assam, working with researchers worldwide." h1 big />
+        <Head n="§7" title="About" lede="A research editing and analysis company in Silchar, Assam, working with researchers worldwide." h1 big />
         <div className="g"><div className="prose">
           <p>SciScribe helps researchers present their own work clearly: language and structure, statistics, figures and the formatting that journals and universities ask for. We work across nine disciplines, from medicine to law.</p>
           <p>We started with a simple rule. The research belongs to the people who did it, so we edit, analyse and advise, and every change comes back for you to accept or reject.</p>

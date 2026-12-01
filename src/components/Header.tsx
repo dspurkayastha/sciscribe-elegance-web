@@ -4,11 +4,11 @@ import { usePathname } from "next/navigation";
 import { useEffect, useState } from "react";
 
 const NAV = [
-  ["/subjects", "Subjects"],
-  ["/services", "Services"],
-  ["/pricing", "Fees"],
-  ["/how-we-work", "How we work"],
-  ["/about", "About"],
+  ["/subjects", "Subjects", 1],
+  ["/services", "Services", 3],
+  ["/pricing", "Fees", 4],
+  ["/how-we-work", "How we work", 6],
+  ["/about", "About", 7],
 ] as const;
 
 export default function Header() {
@@ -20,9 +20,9 @@ export default function Header() {
       <div className="wrap g">
         <Link className="wm" href="/">SciScribe</Link>
         <nav id="nav" aria-label="Main">
-          {NAV.map(([href, label], i) => (
+          {NAV.map(([href, label, n]) => (
             <Link key={href} href={href} aria-current={path === href || path.startsWith(href + "/") ? "page" : undefined}>
-              <span>§{i + 1}</span>{label}
+              <span>§{n}</span>{label}
             </Link>
           ))}
         </nav>
