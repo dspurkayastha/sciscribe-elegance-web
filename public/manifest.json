@@ -1,11 +1,11 @@
 {
-  "name": "SciScribe Elegance",
+  "name": "SciScribe",
   "short_name": "SciScribe",
-  "description": "Professional Scientific Writing Services",
+  "description": "Research editing, statistics and figures",
   "start_url": "/",
   "display": "standalone",
-  "background_color": "#ffffff",
-  "theme_color": "#000000",
+  "background_color": "#f1eee7",
+  "theme_color": "#f1eee7",
   "icons": [
     {
       "src": "/apple-icon.png",
@@ -19,6 +19,5 @@
     }
   ],
   "prefer_related_applications": false,
-  "orientation": "portrait",
   "scope": "/"
 }
