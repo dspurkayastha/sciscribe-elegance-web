@@ -3,7 +3,7 @@ import { Suspense } from "react";
 import SubjectList from "@/components/SubjectList";
 import LiveEdit from "@/components/LiveEdit";
 import EnquiryForm from "@/components/EnquiryForm";
-import { Fees, Head, OurLine, ServicesTable } from "@/components/Blocks";
+import { Fees, OurLine, PromiseStrip, Promises, ServicesTable } from "@/components/Blocks";
 import { site } from "@/lib/site";
 
 export default function Home() {
@@ -22,6 +22,7 @@ export default function Home() {
             <p className="k mono">For theses, manuscripts, systematic reviews and reviewer responses in nine disciplines.</p>
             <p className="lede">We edit, analyse and format research written by its authors. Every change comes back as a tracked edit, and the work stays yours.</p>
             <div className="acts"><Link className="b solid" href="/contact">Start an enquiry →</Link><Link className="b" href="/pricing">Fees</Link></div>
+            <PromiseStrip />
           </div>
           <figure className="heroimg">
             <img src="/img/hero.webp" alt="Macro photograph of paper fibres crossed by a line of ink" width={1568} height={672} fetchPriority="high" />
@@ -54,13 +55,15 @@ export default function Home() {
         </div>
       </section>
 
+      <Promises n="§4.1" title="Our promises" />
+
       <OurLine />
 
       <section className="s" id="enquire" aria-labelledby="h-enq">
         <div className="wrap">
           <div className="sh"><span className="mono">§5</span><h2 id="h-enq" className="disp">Enquire</h2><p>Tell us about the work. We reply with a scope and a fixed quote.</p></div>
           <div className="g">
-            <div className="formside"><p>Prefer email?</p><p><a href={`mailto:${site.email}`}>{site.email}</a></p></div>
+            <div className="formside"><p>Your first draft review is free. Want an NDA first? Say so in your message and we&apos;ll send one before you share files.</p><p>Prefer email?</p><p><a href={`mailto:${site.email}`}>{site.email}</a></p></div>
             <Suspense><EnquiryForm /></Suspense>
           </div>
         </div>

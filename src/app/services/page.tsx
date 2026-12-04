@@ -1,6 +1,6 @@
 import Link from "next/link";
 import type { Metadata } from "next";
-import { Head, OurLine, ServicesTable } from "@/components/Blocks";
+import { Head, OurLine, Promises, ServicesTable } from "@/components/Blocks";
 import { addOns } from "@/lib/pricing";
 
 export const metadata: Metadata = { title: "Services", description: "Language editing, statistical analysis, figures, journal formatting, reviewer responses, thesis editing and support for systematic reviews and meta-analyses." };
@@ -31,6 +31,7 @@ export default function Services() {
           <div><span className="mono">Next</span><h3>Fees</h3><p>Fixed packages and a quote for anything else. <Link href="/pricing">See fees →</Link></p></div>
         </div>
       </div></section>
+      <Promises n="§3.1" title="Our promises" />
       <OurLine />
     </>
   );

@@ -1,5 +1,6 @@
 import Link from "next/link";
 import { addOns, inr, packages, synthesis, taxNote, usd, type Pkg } from "@/lib/pricing";
+import { promises } from "@/lib/site";
 
 export function Head({ n, title, lede, h1, big }: { n: string; title: string; lede?: string; h1?: boolean; big?: boolean }) {
   const T = h1 ? "h1" : "h2";
@@ -74,5 +75,26 @@ export function OurLine({ link = true }: { link?: boolean }) {
         {link && <Link href="/our-line">Read how we work with integrity →</Link>}
       </div>
     </section>
+  );
+}
+
+export function PromiseStrip() {
+  return (
+    <ul className="pledges mono" aria-label="Our promises">
+      {promises.map((p) => <li key={p.id}><Link href={`/how-we-work#${p.id}`}>{p.short}</Link></li>)}
+    </ul>
+  );
+}
+
+export function Promises({ n = "Promise", title = "Before, during and after" }: { n?: string; title?: string }) {
+  return (
+    <section className="s" aria-labelledby="h-promise"><div className="wrap">
+      <div className="sh"><span className="mono">{n}</span><h2 id="h-promise" className="disp">{title}</h2></div>
+      <div className="cols">
+        {promises.map((p, i) => (
+          <div key={p.id} id={p.id}><span className="mono">{String(i + 1).padStart(2, "0")}</span><h3>{p.title}</h3><p>{p.body}</p></div>
+        ))}
+      </div>
+    </div></section>
   );
 }

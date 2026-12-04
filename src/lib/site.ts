@@ -23,3 +23,25 @@ export const site = {
 
 // Preview builds are kept out of search engines.
 export const isProduction = process.env.NEXT_PUBLIC_SITE_ENV === "production";
+
+// The three promises our ads make. Keep the wording here and the ads in step.
+export const promises = [
+  {
+    id: "draft-review",
+    title: "Free draft review",
+    short: "Free draft review",
+    body: "Send your draft before you commit. We review it and tell you what it needs and what it will cost, free of charge.",
+  },
+  {
+    id: "deletion",
+    title: "Files deleted after delivery",
+    short: "Files deleted after delivery",
+    body: "Once your project is delivered, we delete your files from our systems. Keep your own copy, because we can't restore them.",
+  },
+  {
+    id: "nda",
+    title: "NDA on request",
+    short: "NDA on request",
+    body: "Ask, and we'll sign a non-disclosure agreement with you before you send anything.",
+  },
+] as const;

@@ -59,6 +59,7 @@ export default function EnquiryForm() {
       <div><label htmlFor="e-svc">Service</label>
         <select id="e-svc" name="service" defaultValue={allPackages.find((p) => p.id === pre)?.name ?? "Not sure yet"}>
           {allPackages.map((p) => <option key={p.id}>{p.name}</option>)}
+          <option>Free draft review</option>
           <option>Single service or add-on</option>
           <option>Not sure yet</option>
         </select></div>

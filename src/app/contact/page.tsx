@@ -12,6 +12,8 @@ export default function Contact() {
       <Head n="§5" title="Enquire" lede="Tell us about the work. We reply with a scope and a fixed quote." h1 big />
       <div className="g">
         <div className="formside">
+          <p>Your first draft review is free. Want an NDA first? Say so in your message and we&apos;ll send one before you share files.</p>
+          <p>Files are deleted after delivery.</p>
           <p>Prefer email or a call?</p>
           <p><a href={`mailto:${site.email}`}>{site.email}</a></p>
           <p><a href={site.phoneHref}>{site.phone}</a></p>
