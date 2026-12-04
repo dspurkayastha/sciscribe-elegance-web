@@ -36,7 +36,7 @@ export const promises = [
     id: "deletion",
     title: "Files deleted after delivery",
     short: "Files deleted after delivery",
-    body: "Once your project is delivered, we delete your files from our systems. Keep your own copy, because we can't restore them.",
+    body: "We delete your files from our systems once the 7-day revision window after delivery closes. Keep your own copy, because we can't restore them.",
   },
   {
     id: "nda",

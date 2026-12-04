@@ -13,7 +13,7 @@ export default function Contact() {
       <div className="g">
         <div className="formside">
           <p>Your first draft review is free. Want an NDA first? Say so in your message and we&apos;ll send one before you share files.</p>
-          <p>Files are deleted after delivery.</p>
+          <p>Files are deleted after delivery, once the 7-day revision window closes.</p>
           <p>Prefer email or a call?</p>
           <p><a href={`mailto:${site.email}`}>{site.email}</a></p>
           <p><a href={site.phoneHref}>{site.phone}</a></p>

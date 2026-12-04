@@ -18,7 +18,7 @@ export default function Terms() {
       <h2>4. Ownership</h2>
       <p>You keep ownership of everything you send us and of the final work. You confirm that you have the right to share it with us. You give us a limited licence to use it only to provide the service you ordered. We claim no authorship or credit.</p>
       <h2>5. Confidentiality</h2>
-      <p>We treat your documents and data as confidential and don&apos;t share, publish or reuse them without your permission, except where needed to deliver the service or where the law requires it. On request, we sign a non-disclosure agreement with you before you share any material. We delete your project files after delivery, so keep your own copies.</p>
+      <p>We treat your documents and data as confidential and don&apos;t share, publish or reuse them without your permission, except where needed to deliver the service or where the law requires it. On request, we sign a non-disclosure agreement with you before you share any material. We delete your project files once the 7-day revision window after delivery closes, so keep your own copies.</p>
       <h2>6. Academic integrity</h2>
       <p>You are responsible for following the rules of your university, journal or funder, including any declaration of editing or statistical help. We may decline or stop work that would breach <Link href="/our-line">Our line</Link>; any refund then follows the <Link href="/refund">refund policy</Link>.</p>
       <h2>7. Revisions</h2>

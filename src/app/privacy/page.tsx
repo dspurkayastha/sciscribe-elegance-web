@@ -29,7 +29,7 @@ export default function Privacy() {
       <h2>Cookies, analytics and ads</h2>
       <p>We use Google Analytics to measure site use and the Google tag for Google Ads to measure enquiries that come from our ads. Both may set cookies. The banner on your first visit lets you accept or decline them; the site works the same either way. Visitors in the European Economic Area, the UK and Switzerland are opted out until they accept. To change your choice, clear this site&apos;s data in your browser and choose again when the banner returns. You can also use Google&apos;s ad settings to control ad personalisation.</p>
       <h2>How long we keep it</h2>
-      <p>We delete your project files from our systems after delivery. Files attached to an enquiry that doesn&apos;t become a project are deleted once the enquiry is closed. We keep enquiry details for up to two years, and invoices as long as tax law requires.</p>
+      <p>We delete your project files from our systems once the 7-day revision window after delivery closes. Files attached to an enquiry that doesn&apos;t become a project are deleted once the enquiry is closed. We keep enquiry details for up to two years, and invoices as long as tax law requires.</p>
       <h2>Your rights</h2>
       <p>You can ask to see, correct or delete your personal data, withdraw consent, or nominate someone to act for you. Email <a href={`mailto:${site.grievanceOfficer.email}`}>{site.grievanceOfficer.email}</a> and we&apos;ll respond within 30 days.</p>
       <h2>Grievance officer</h2>
