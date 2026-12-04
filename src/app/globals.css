@@ -70,15 +70,20 @@ button{font:inherit;cursor:pointer}
 /* subjects list */
 .subj{list-style:none;margin:0;padding:0;border-top:1px solid var(--rule)}
 .subj li{border-bottom:1px solid var(--hair)}
-.subj a{display:grid;grid-template-columns:repeat(12,1fr);column-gap:clamp(10px,1.6vw,24px);align-items:baseline;padding:10px 0 6px;text-decoration:none}
-.subj .n{grid-column:1/2;color:var(--mute)}
-.subj .nm{grid-column:2/10;font-size:clamp(36px,5.6vw,92px);transition:color .2s,font-stretch .45s cubic-bezier(.2,.7,.2,1)}
-.subj .ex{grid-column:10/13;color:var(--mute);font-size:14px}
-.subj a:hover .nm,.subj a:focus-visible .nm{color:var(--blue);font-stretch:100%}
+.subj a{position:relative;display:grid;grid-template-columns:repeat(12,1fr);column-gap:clamp(10px,1.6vw,24px);align-items:baseline;padding:10px 0 6px;text-decoration:none;isolation:isolate}
+.subj .n{grid-column:1/2;color:var(--mute);transition:color .3s}
+.subj .nm{grid-column:2/10;font-size:clamp(36px,5.6vw,92px);transition:color .3s}
+.subj .ex{grid-column:10/13;color:var(--mute);font-size:14px;transition:color .3s}
+.subj a:hover .nm,.subj a:focus-visible .nm{color:var(--blue)}
 .subj .th{display:none}
-.float{position:fixed;left:0;top:0;width:min(30vw,420px);aspect-ratio:3/2;pointer-events:none;z-index:40;opacity:0;transform:translate(-50%,-50%) scale(.9);transition:opacity .25s,transform .25s}
-.float.on{opacity:1;transform:translate(-50%,-50%) scale(1)}
-.float img{width:100%;height:100%;object-fit:cover}
+.subj .bg{display:none}
+@media (hover:hover) and (min-width:901px){
+  .subj .bg{display:block;position:absolute;inset:0 calc(-1 * clamp(16px,2.6vw,40px));z-index:-1;overflow:hidden;background:var(--ink);clip-path:inset(0 100% 0 0);transition:clip-path .55s cubic-bezier(.2,.7,.2,1)}
+  .subj .bg img{width:100%;height:100%;object-fit:cover;opacity:.5;filter:grayscale(1);transform:scale(1.06);transition:transform 1.2s cubic-bezier(.2,.7,.2,1)}
+  .subj a:hover .bg,.subj a:focus-visible .bg{clip-path:inset(0 0 0 0)}
+  .subj a:hover .bg img,.subj a:focus-visible .bg img{transform:scale(1)}
+  .subj a:hover :is(.nm,.n,.ex),.subj a:focus-visible :is(.nm,.n,.ex){color:var(--paper)}
+}
 
 /* live edit */
 .live{height:260vh;position:relative}
@@ -218,7 +223,6 @@ tr:hover td:first-child{color:var(--blue)}
   .subj .n{grid-column:1/3}.subj .nm{grid-column:3/13}.subj .ex{grid-column:3/13;padding-bottom:8px}
   .subj .th{display:block;grid-column:3/13;margin:6px 0 10px}
   .subj .th img{aspect-ratio:3/2;object-fit:cover;width:100%}
-  .float{display:none}
   .live{height:auto}
   .live .pin{position:static;height:auto;padding:30px 0}
   .live .doc,.live .rail,.live .lab,.live .cmt{grid-column:1/13}
