@@ -7,4 +7,4 @@ npm install
 npm run dev
 ```
 
-Production builds must set `NEXT_PUBLIC_SITE_ENV=production`, otherwise pages are marked noindex.
+Preview builds set `NEXT_PUBLIC_SITE_ENV=preview`, which marks every page noindex. Production builds need nothing set.

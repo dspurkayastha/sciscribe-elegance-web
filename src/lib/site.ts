@@ -25,7 +25,9 @@ export const site = {
 } as const;
 
 // Preview builds are kept out of search engines.
-export const isProduction = process.env.NEXT_PUBLIC_SITE_ENV === "production";
+// Indexable unless the build is explicitly marked as a preview, so a server
+// build without the variable can never hide the live site from search.
+export const isProduction = process.env.NEXT_PUBLIC_SITE_ENV !== "preview";
 
 // The three promises our ads make. Keep the wording here and the ads in step.
 export const promises = [
