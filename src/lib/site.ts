@@ -17,7 +17,7 @@ export const site = {
     name: "Dr. Debaraj Shome Purkayastha",
     email: "support@sciscribesolutions.com",
   },
-  ga4: "G-LBF34FLVPE",
+  ga4: "G-2CN89F9HST",
   googleTag: "GTM-P3QJ323C",
 } as const;
 
