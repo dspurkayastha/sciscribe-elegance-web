@@ -9,7 +9,7 @@ export const site = {
   url: "https://www.sciscribesolutions.com",
   cin: "U72200AS2025OPC029027",
   gstin: "18ABRCS4680H1ZO",
-  registeredOffice: "Chandmari Road, Tarapur, Silchar, Assam 788003, India",
+  registeredOffice: "House No. 39, Chandmari Vivekananda Link Road, Tarapur, Silchar, Assam 788003, India",
   registeredOfficeShort: "Silchar, Assam, India",
   email: "contact@sciscribesolutions.com",
   supportEmail: "support@sciscribesolutions.com",
