@@ -1,5 +1,6 @@
 import Link from "next/link";
 import { site } from "@/lib/site";
+import OfficeLine from "@/components/OfficeLine";
 
 export default function Footer() {
   return (
@@ -13,7 +14,7 @@ export default function Footer() {
             <p>GSTIN {site.gstin}</p>
           </div>
           <div className="c2">
-            <p>Registered office: {site.registeredOffice}</p>
+            <OfficeLine />
             <p><a href={`mailto:${site.email}`}>{site.email}</a></p>
             <p><a href={site.phoneHref}>{site.phone}</a></p>
           </div>

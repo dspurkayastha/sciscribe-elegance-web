@@ -10,7 +10,7 @@ export default function Grievance() {
       <h2>Grievance officer</h2>
       <ul>
         <li>{site.grievanceOfficer.name}</li>
-        <li>{site.legalName}, {site.registeredOffice}</li>
+        <li>{site.legalName}, {site.registeredOfficeShort}</li>
         <li>Email: <a href={`mailto:${site.grievanceOfficer.email}`}>{site.grievanceOfficer.email}</a></li>
         <li>Phone: <a href={site.phoneHref}>{site.phone}</a></li>
       </ul>

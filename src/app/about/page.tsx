@@ -18,7 +18,7 @@ export default function About() {
           <ul>
             <li>CIN {site.cin}</li>
             <li>GSTIN {site.gstin}</li>
-            <li>Registered office: {site.registeredOffice}</li>
+            <li>Registered office: {site.registeredOfficeShort}</li>
             <li>Email: <a href={`mailto:${site.email}`}>{site.email}</a></li>
             <li>Phone: <a href={site.phoneHref}>{site.phone}</a></li>
           </ul>

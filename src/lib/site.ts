@@ -1,13 +1,16 @@
 // Company and legal details shown in the footer and on legal pages.
 // Companies (Incorporation) Rules 2014, Rule 26 asks for the full registered
-// office address on the website: replace `registeredOffice` before launch.
+// office address on the landing page. Dev wants it low-profile: the full
+// address shows only in the home page footer, Terms and Privacy; every other
+// page uses `registeredOfficeShort`.
 export const site = {
   name: "SciScribe",
   legalName: "SciScribe Solutions OPC Private Limited",
   url: "https://www.sciscribesolutions.com",
   cin: "U72200AS2025OPC029027",
   gstin: "18ABRCS4680H1ZO",
-  registeredOffice: "Silchar, Assam, India",
+  registeredOffice: "Chandmari Road, Tarapur, Silchar, Assam 788003, India",
+  registeredOfficeShort: "Silchar, Assam, India",
   email: "contact@sciscribesolutions.com",
   supportEmail: "support@sciscribesolutions.com",
   refundsEmail: "refunds@sciscribesolutions.com",
