@@ -18,7 +18,8 @@ export default function Header() {
   return (
     <header className={"hdr" + (open ? " open" : "")}>
       <div className="wrap g">
-        <Link className="wm" href="/">SciScribe</Link>
+        {/* a full load on purpose: the home page runs its own 3D engine */}
+        <a className="wm" href="/">SciScribe</a>
         <nav id="nav" aria-label="Main">
           {NAV.map(([href, label, n]) => (
             <Link key={href} href={href} aria-current={path === href || path.startsWith(href + "/") ? "page" : undefined}>

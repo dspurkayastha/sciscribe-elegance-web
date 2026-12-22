@@ -1,14 +1,8 @@
 import type { Metadata, Viewport } from "next";
-import { Archivo, Inter_Tight, JetBrains_Mono } from "next/font/google";
-import Header from "@/components/Header";
-import Footer from "@/components/Footer";
 import Consent from "@/components/Consent";
 import { isProduction, site } from "@/lib/site";
-import "./globals.css";
-
-const archivo = Archivo({ subsets: ["latin"], axes: ["wdth"], variable: "--font-archivo", display: "swap" });
-const inter = Inter_Tight({ subsets: ["latin"], variable: "--font-inter", display: "swap" });
-const mono = JetBrains_Mono({ subsets: ["latin"], weight: ["400", "500"], variable: "--font-mono", display: "swap" });
+import "@/unfold/fonts.css";
+import "@/unfold/consent.css";
 
 export const metadata: Metadata = {
   metadataBase: new URL(site.url),
@@ -21,7 +15,7 @@ export const metadata: Metadata = {
   manifest: "/manifest.json",
 };
 
-export const viewport: Viewport = { themeColor: "#f1eee7" };
+export const viewport: Viewport = { themeColor: "#1d5144", viewportFit: "cover" };
 
 // Consent Mode v2: denied by default in the EEA, UK and Switzerland, granted elsewhere,
 // then the visitor's own choice from the banner, kept in localStorage.
@@ -45,7 +39,7 @@ const orgLd = {
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
-    <html lang="en" className={`${archivo.variable} ${inter.variable} ${mono.variable}`}>
+    <html lang="en" suppressHydrationWarning>
       <head>
         <script dangerouslySetInnerHTML={{ __html: consentInit }} />
         <script async src={`https://www.googletagmanager.com/gtm.js?id=${site.googleTag}`} />
@@ -53,10 +47,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
         <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(orgLd) }} />
       </head>
       <body>
-        <a className="skip" href="#main">Skip to content</a>
-        <Header />
-        <main id="main">{children}</main>
-        <Footer />
+        {children}
         <Consent />
       </body>
     </html>

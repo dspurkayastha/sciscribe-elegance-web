@@ -22,6 +22,8 @@ const nextConfig = {
           { key: "Permissions-Policy", value: "camera=(), microphone=(), geolocation=()" },
         ],
       },
+      // three.js sits in a folder named after its version; scripts are asked for with ?v= from src/unfold/version.ts; give cloth.jpg or card.jpg a new name if you change one
+      { source: "/unfold/:path*", headers: [{ key: "Cache-Control", value: "public, max-age=31536000, immutable" }] },
       { source: "/service-worker.js", headers: [{ key: "Cache-Control", value: "no-cache" }] },
     ];
   },

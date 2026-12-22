@@ -1,6 +1,6 @@
 # SciScribe website
 
-Next.js 16 App Router, React 19, TypeScript, plain CSS (`src/app/globals.css`). No UI library.
+Next.js 16 App Router, React 19, TypeScript, plain CSS (home page: `src/unfold/`, written by the Unfold build, and `public/unfold/`; every other page: `src/app/(pages)/pages.css`). No UI library.
 
 - Company, legal and tracking IDs: `src/lib/site.ts` (registered office address must be the full address before launch, Companies Rules 2014 r.26).
 - Every price: `src/lib/pricing.ts` (prices exclude GST).
